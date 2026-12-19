@@ -1,4 +1,4 @@
-# Hi, I'm ELviS 👋
+# I'm ELviS 
 
 Independent developer building observability and workflow tools for AI coding agents.
 
